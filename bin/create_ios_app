@@ -1,0 +1,4 @@
+#!/bin/sh
+set -euo pipefail
+DIR="$(CDPATH= cd -- "$(dirname "$0")" && pwd)"
+exec python3 "$DIR/create_ios_app.py" "$@"

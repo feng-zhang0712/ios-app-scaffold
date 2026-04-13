@@ -1,0 +1,28 @@
+disabled_rules:
+  - trailing_comma
+opt_in_rules:
+  - closure_spacing
+  - empty_count
+  - explicit_init
+  - fatal_error_message
+  - first_where
+  - overridden_super_call
+  - private_outlet
+  - redundant_nil_coalescing
+  - sorted_first_last
+  - sorted_imports
+line_length:
+  warning: 140
+  error: 200
+indentation_width:
+  indentation_width: 2
+identifier_name:
+  min_length:
+    warning: 2
+type_name:
+  min_length:
+    warning: 3
+excluded:
+  - build
+  - DerivedData
+  - .build
