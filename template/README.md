@@ -17,6 +17,7 @@ xcodegen generate
 - `Sources/App/Domain` — entities, repository contracts, use cases
 - `Sources/App/Data` — repository implementations
 - `Sources/App/Presentation` — ViewController + ViewModel (MVVM)
+- `Sources/App/Supporting` — `AppDelegate`, `SceneDelegate`, `Info.plist`
 - `Packages/DesignSystem` — semantic `UIColor`, spacing / radius (UIKit-first)
 - `Packages/CoreKit` — logging and shared dependency interfaces
 

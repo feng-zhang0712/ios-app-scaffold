@@ -35,7 +35,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: __BUNDLE_ID__
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: NO
-        INFOPLIST_FILE: Sources/App/Info.plist
+        INFOPLIST_FILE: Sources/App/Supporting/Info.plist
 
 schemes:
   __PRODUCT_NAME__:

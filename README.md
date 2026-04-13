@@ -86,7 +86,7 @@ chmod +x /Users/frank/Desktop/Workspace/ios-app-scaffold/bin/create_ios_app \
 
 ## What you get
 
-- **App target** — `AppDelegate` + `SceneDelegate`, programmatic `UIWindow`, `MVVM + Clean` sample (`Application/Domain/Data/Presentation`), `Info.plist`, asset catalog.
+- **App target** — `MVVM + Clean` sample (`Application/Domain/Data/Presentation`) plus startup files in `Supporting` (`AppDelegate`, `SceneDelegate`, `Info.plist`) and asset catalog.
 - **`Packages/DesignSystem`** — semantic `UIColor` palette + layout tokens (no SwiftUI dependency).
 - **`Packages/CoreKit`** — `AppDependencies`, `AppLogging` (`Logger`).
 - **`project.yml`** — XcodeGen definition; run `xcodegen generate` after editing targets or packages.
